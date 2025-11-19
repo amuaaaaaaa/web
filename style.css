@@ -1,7 +1,8 @@
-body{
+body {
     background-color: black;
 }
-*{
+
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
@@ -9,7 +10,8 @@ body{
     outline: none;
     scroll-behavior: smooth;
 }
-header{
+
+header {
     position: fixed;
     top: 0;
     right: 0;
@@ -22,73 +24,87 @@ header{
     justify-content: space-between;
     transition: all .50s ease;
 }
-.logo{
+
+.logo {
     font-size: 33px;
     color: white;
-    font-weight: 700 ;
+    font-weight: 700;
 }
-span{
+
+span {
     color: orange;
 }
-.navbar{
+
+.navbar {
     display: flex;
 }
-.navbar a{
+
+.navbar a {
     color: white;
     font-size: large;
     font-weight: 500;
     margin: 15px 22px;
 
 }
-.navbar a:hover{
+
+.navbar a:hover {
     color: orange;
 }
-.h-right{
+
+.h-right {
     display: flex;
     align-items: center;
 }
-.h-right a:first-child{
+
+.h-right a:first-child {
     color: white;
     font-size: large;
     margin-right: 20px;
 }
-.h-right a{
+
+.h-right a {
     vertical-align: middle;
     font-size: 20px;
     color: white;
     margin-right: 18px;
     margin-left: 5px;
 }
-.h-right a:hover{
+
+.h-right a:hover {
     color: orange;
     transform: translate(-3px);
 
 }
-#menu-icon{
+
+#menu-icon {
     color: white;
     font-size: 30px;
     cursor: pointer;
     z-index: 10001;
     display: none;
 }
-section{
+
+section {
     padding: 70px 17% 60px;
 }
-.home-text{
+
+.home-text {
     color: white;
 }
-.home{
+
+.home {
     position: relative;
     height: 100vh;
     width: 100%;
-    background-image: linear-gradient(to left, rgba(0,0,0,0.6),rgba(0,0,0,0.3)),url(https://wallpapercave.com/wp/wp6848917.jpg);
+    background-image: linear-gradient(to left, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3)), url(https://wallpapercave.com/wp/wp6848917.jpg);
     background-size: cover;
     background-position: bottom center;
     display: flex;
     align-items: center;
     justify-content: flex-start;
 }
-.home-text h5{
+
+.home-text h5 {
     font-size: 19px;
     font-weight: 600;
     margin-bottom: 10px;
@@ -96,20 +112,23 @@ section{
     letter-spacing: 6px;
     color: orange;
 }
-.home-text h1{
+
+.home-text h1 {
     font-size: 80px;
     font-weight: 800;
     line-height: 1.2;
     margin-bottom: 20px;
 }
-.home-text p{
+
+.home-text p {
     font-size: large;
     font-weight: 500;
     line-height: 30px;
     color: #ffffffab;
     margin-bottom: 35px;
 }
-.btn{
+
+.btn {
     display: inline-block;
     padding: 13px 40px;
     background: rgb(194, 132, 17);
@@ -121,19 +140,22 @@ section{
     transition: all .50s ease;
     cursor: pointer;
 }
-.btn:hover{
+
+.btn:hover {
     transform: translate(10px);
     border: 2px solid white;
     background: transparent;
     color: white;
 }
-.feature-content{
+
+.feature-content {
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(150px,auto));
+    grid-template-columns: repeat(auto-fit, minmax(150px, auto));
     align-items: center;
     text-align: center;
     gap: 3rem;
 }
+
 .feature-content h4 {
     color: white;
     font-size: 18px;
@@ -147,6 +169,7 @@ section{
     color: orange;
     transform: scale(1.05);
 }
+
 /*
 .row-img{
     overflow: hidden;
@@ -172,7 +195,7 @@ section{
     transform: scale(1.2);
 }
     */
-    .row {
+.row {
     text-align: center;
     transition: all 0.4s ease;
 }
@@ -209,15 +232,17 @@ section{
     transform: scale(1.1);
 }
 
-.feature-content h4{
+.feature-content h4 {
     font-size: 17px;
     font-weight: 500;
     cursor: pointer;
     transition: all .50s ease;
 }
-.feature-content h4:hover{
+
+.feature-content h4:hover {
     color: orange;
 }
+
 .holiday {
     display: flex;
     align-items: center;
@@ -233,7 +258,8 @@ section{
     border-radius: 20px;
     object-fit: cover;
 }
-.holiday-img img:hover{
+
+.holiday-img img:hover {
     transform: scale(1.1);
     transition-duration: 1s;
     transition: 0.50s ease;
@@ -264,4 +290,255 @@ section{
     font-size: 17px;
     margin-top: -5px;
     padding-bottom: 10px;
+}
+.tour-content img {
+    height: 500px;
+    width: 550px;
+}
+
+.tour-content h4 {
+    color: white;
+}
+
+.tour h2 {
+    color: white;
+}
+
+.center-text {
+    text-align: center;
+}
+
+.center-text h2 {
+    font-weight: 500;
+}
+
+.tour-content {
+    display: flex;
+
+}
+
+.box {
+    position: relative;
+}
+
+.box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    filter: brightness(75%);
+}
+
+.box h6 {
+    position: absolute;
+    left: 25px;
+    bottom: 95px;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+}
+
+.box h4 {
+    position: absolute;
+    left: 25px;
+    bottom: 65px;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+}
+
+.box img:hover {
+    filter: brightness(95%);
+    transform: scale(1.04);
+}
+
+.center-btn {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.culture-text {
+    color: white;
+}
+
+.Culture {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: 100px 17%;
+    background-color: black;
+}
+
+.video-background video {
+
+    width: 800px;
+    border-radius: 20px;
+    object-fit: cover;
+    margin-top: 70px;
+    margin-right: -200px;
+}
+
+.culture-text {
+    color: white;
+    max-width: 600px;
+}
+
+.culture-text h5 {
+    color: orange;
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.culture-text h2 {
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.culture-text p {
+    color: #ffffffb3;
+    line-height: 1.6;
+    font-size: 17px;
+    margin-top: -5px;
+    padding-bottom: 10px;
+}
+
+.newsletter-content {
+    display: grid;
+    align-items: center;
+    gap: 2rem;
+}
+
+.newsletter-text {
+    color: white;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.newsletter-text p {
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffffab;
+}
+
+.newsletter-content form {
+    display: flex;
+    gap: 1rem;
+    margin-left: 800px;
+    margin-top: -180px;
+}
+
+.newsletter-content form input {
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.footer{
+    display: flex;
+    gap: 20rem;
+    color: white;
+}
+.footer-box{
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+.footer-box h3{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.footer-box a{
+    color: white;
+    margin-bottom: 1rem;
+}
+.footer-box a:hover{
+    transform: translateX(-5px);
+    color: orange;
+}
+.social{
+    display: inline-flex;
+    align-items: center;
+     color: orange;
+     font-size: 20px;
+}
+@media (max-width:1700px){
+    header{
+        padding: 18px 8%;
+    }
+    header.sticky{
+        padding: 7px 8%;
+    }
+        section{
+            padding: 50px 8% 40px;
+        }
+    }
+@media (max-width:1200px){
+    header{
+        padding: 14px 5%;
+    }
+    header.sticky{
+        padding: 7px 5%;
+    }
+        section{
+            padding: 45px 5% 35px;
+        }
+        :root{
+            --h1-font: 4.6rem;
+            --h2-font: 2.8rem;
+            --p-font: 15px;
+        }
+        .home{
+            height: 90vh;
+        }
+    }
+@media (max-width:1050px){
+    .feature-content{
+        gap: 1.5rem;
+    }
+    .holiday{
+        gap: 3rem;
+    }
+    .Culture{
+        gap: 3rem;
+    }
+    .navbar{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        padding: 40px 60px;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+    }
+    .navbar a{
+        display: block;
+        color: #979797;
+        padding: 0;
+        margin: 0px,0px,40px,0px;
+        font-size: 2.2rem;
+        font-weight: 400;
+    }
+    .navbar.open{
+        left: 0;
+    }
+}
+@media (max-width:800px){
+    .holiday{
+        grid-template-columns: 1fr;
+    }
+    .culture{
+        grid-template-columns: 1fr;
+    }
+    .newsletter-content{
+        grid-template-columns: 1fr;
+    }
 }
